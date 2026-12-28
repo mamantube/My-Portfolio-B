@@ -1,12 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" data-theme="firman-dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/titleLogo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mamandev</title>
+    <title>mancadev studio — Jasa Pembuatan &amp; Pengelolaan Website | Muhammad Firman Hidayat</title>
+    <meta
+      name="description"
+      content="mancadev studio &amp; portofolio Muhammad Firman Hidayat — Jasa pembuatan dan pengelolaan website modern berbasis React.js, Vue.js, Node.js, Express.js, dan Laravel di Tangerang, Indonesia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('firman-theme');
+          var theme = saved === 'light' ? 'firman-light' : 'firman-dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'firman-dark');
+        }
+      })();
+    </script>
   </head>
-  <body>
+  <body class="bg-base-100 text-base-content antialiased selection:bg-primary/30 selection:text-primary-content">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
