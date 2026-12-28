@@ -81,7 +81,7 @@ export function ServicesSection() {
           <button
             type="button"
             onClick={() =>
-              openWhatsApp('Halo mancadev studio, saya ingin konsultasi kebutuhan pembuatan atau pengelolaan website.')
+              openWhatsApp('Halo mamandev studio, saya ingin konsultasi kebutuhan pembuatan atau pengelolaan website.')
             }
             className="btn btn-primary w-fit rounded-full px-6 shadow-lg shadow-primary/25"
           >

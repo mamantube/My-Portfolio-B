@@ -1,11 +1,11 @@
 export const profileData = {
   name: 'Muhammad Firman Hidayat',
   shortName: 'Firman',
-  brandName: 'mancadev studio',
-  brandMark: 'MD',
-  brandLead: 'mancadev',
+  brandName: 'mamandev studio',
+  brandMark: 'mds',
+  brandLead: 'mamandev',
   brandAccent: 'studio',
-  role: 'Full Stack Web Developer & Founder of mancadev studio',
+  role: 'Full Stack Web Developer & Founder of mamandev studio',
   location: 'Tangerang, Indonesia',
   phone: '+62 895-6346-55946',
   email: 'firman.mamandev@gmail.com',
@@ -17,9 +17,9 @@ export const profileData = {
   taglineSub:
     'Portofolio Muhammad Firman Hidayat sekaligus studio pengembangan web untuk membantu bisnis dan personal membangun, meluncurkan, serta mengelola website modern.',
   summary:
-    'Full Stack Web Developer sekaligus pendiri mancadev studio dengan pengalaman membangun aplikasi web melalui proyek personal, klien, dan pelatihan menggunakan React.js, Vue.js, Node.js, Express.js, PHP, dan Laravel. Terampil mengembangkan antarmuka responsif, RESTful API, integrasi database, autentikasi, serta alur kerja e-commerce. Terbiasa dengan Next.js dan deployment aplikasi melalui Hostinger cPanel.',
+    'Full Stack Web Developer sekaligus pendiri mamandev studio dengan pengalaman membangun aplikasi web melalui proyek personal, klien, dan pelatihan menggunakan React.js, Vue.js, Node.js, Express.js, PHP, dan Laravel. Terampil mengembangkan antarmuka responsif, RESTful API, integrasi database, autentikasi, serta alur kerja e-commerce. Terbiasa dengan Next.js dan deployment aplikasi melalui Hostinger cPanel.',
   summarySecondary:
-    'Melalui mancadev studio, saya membantu UMKM, brand, dan individu memiliki website yang cepat, profesional, dan mudah dirawat — mulai dari pembuatan awal hingga pengelolaan berkelanjutan. Saya juga memanfaatkan OpenAI Codex untuk prototyping dan pengembangan berbantuan AI dengan tetap meninjau serta memahami setiap baris kode agar maintainable.',
+    'Melalui mamandev studio, saya membantu UMKM, brand, dan individu memiliki website yang cepat, profesional, dan mudah dirawat — mulai dari pembuatan awal hingga pengelolaan berkelanjutan. Saya juga memanfaatkan OpenAI Codex untuk prototyping dan pengembangan berbantuan AI dengan tetap meninjau serta memahami setiap baris kode agar maintainable.',
   socials: {
     whatsapp: 'https://wa.me/62895634655946',
     email: 'mailto:firman.mamandev@gmail.com',
@@ -28,7 +28,7 @@ export const profileData = {
     portfolio: 'https://firman-ten.vercel.app/',
   },
   highlights: [
-    { label: 'Brand Studio', value: 'mancadev studio' },
+    { label: 'Brand Studio', value: 'mamandev studio' },
     { label: 'Lokasi', value: 'Tangerang, ID' },
     { label: 'Pendidikan', value: 'UIN Jakarta • Cumlaude' },
     { label: 'Sertifikasi', value: '5+ Kredensial' },
@@ -54,7 +54,7 @@ export const servicesData = [
     icon: 'Wrench',
     badge: 'Manage',
     title: 'Pengelolaan & Maintenance',
-    desc: 'Website sudah jalan tapi tidak sempat mengurusnya? Serahkan perawatan rutin, pembaruan konten, hingga urusan teknis hosting ke mancadev studio.',
+    desc: 'Website sudah jalan tapi tidak sempat mengurusnya? Serahkan perawatan rutin, pembaruan konten, hingga urusan teknis hosting ke mamandev studio.',
     features: [
       'Update konten, produk, halaman & fitur berkala',
       'Perbaikan bug dan pengecekan performa rutin',
@@ -113,7 +113,7 @@ export const servicePackagesData = [
       'Integrasi tombol WhatsApp & tautan sosial',
       'Bantuan setup domain & deployment hosting',
     ],
-    waMessage: 'Halo mancadev studio, saya ingin konsultasi paket Starter Web (Landing Page / Company Profile).',
+    waMessage: 'Halo mamandev studio, saya ingin konsultasi paket Starter Web (Landing Page / Company Profile).',
   },
   {
     id: 'business',
@@ -127,7 +127,7 @@ export const servicePackagesData = [
       'Sistem autentikasi & dashboard admin terpadu',
       'Integrasi payment gateway (opsional, mis. Midtrans)',
     ],
-    waMessage: 'Halo mancadev studio, saya ingin konsultasi pembuatan Custom Web App / E-Commerce.',
+    waMessage: 'Halo mamandev studio, saya ingin konsultasi pembuatan Custom Web App / E-Commerce.',
   },
   {
     id: 'care',
@@ -141,7 +141,7 @@ export const servicePackagesData = [
       'Manajemen deployment & Hostinger cPanel',
       'Konsultasi & support prioritas via WhatsApp',
     ],
-    waMessage: 'Halo mancadev studio, saya ingin tanya mengenai layanan Care & Maintenance (pengelolaan website).',
+    waMessage: 'Halo mamandev studio, saya ingin tanya mengenai layanan Care & Maintenance (pengelolaan website).',
   },
 ];
 
