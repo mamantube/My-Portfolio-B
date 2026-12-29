@@ -19,7 +19,7 @@ export default function App() {
             <Route path="*" element={<HomePage />} />
           </Routes>
         </div>
-        <Footer />
+        <Footer isDark={isDark} />
       </div>
     </BrowserRouter>
   );

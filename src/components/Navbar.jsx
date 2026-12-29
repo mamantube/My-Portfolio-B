@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { profileData } from '../data/portfolioData';
+import { BrandMark } from './BrandMark';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
@@ -87,9 +88,7 @@ export function Navbar({ isDark, onToggleTheme }) {
             className="group flex items-center gap-2.5 rounded-full pr-2 text-left focus:outline-none cursor-pointer"
             aria-label="Kembali ke beranda"
           >
-            <span className="flex h-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary to-accent px-2.5 font-display text-[11px] font-extrabold tracking-tight text-primary-content shadow-md transition-transform duration-300 group-hover:scale-105">
-              {profileData.brandMark}
-            </span>
+            <BrandMark isDark={isDark} className="group-hover:scale-105" />
             <span
               className={`font-display text-sm font-bold tracking-tight transition-all duration-300 whitespace-nowrap ${
                 scrolled ? 'hidden sm:inline' : 'inline'
