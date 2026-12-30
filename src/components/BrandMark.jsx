@@ -3,9 +3,9 @@ export function BrandMark({ isDark = true, size = 'md', className = '' }) {
 
   return (
     <span
-      className={`flex shrink-0 items-center justify-center rounded-full border-[1.5px] border-primary transition-transform duration-300 ${
+      className={`flex shrink-0 items-center justify-center rounded-full transition-transform duration-300 ${
         isDark ? 'bg-[#050a0f]' : 'bg-base-100'
-      } ${isSmall ? 'h-8 w-12' : 'h-9 w-[54px] shadow-md'} ${className}`}
+      } ${isSmall ? 'h-8 w-12' : 'h-9 w-[54px]'} ${className}`}
     >
       <img
         src={isDark ? '/assets/logo/mds-bracket-dark.svg' : '/assets/logo/mds-bracket-light.svg'}
